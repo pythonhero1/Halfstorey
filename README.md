@@ -4,6 +4,8 @@ A concept website for a made-up architecture studio, by [Oderinde Stephen](https
 
 ![The Halfstorey opening, with Look up standing behind orange walls](docs/roof.jpg)
 
+Live site: [halfstorey.vercel.app](https://halfstorey.vercel.app/). [Read the case study](https://halfstorey.vercel.app/case-study/) or [watch the walkthrough](video/halfstorey-walkthrough.mp4).
+
 ## Floor by floor
 
 - **Roof:** the headline stands behind the walls and sinks as you scroll.
